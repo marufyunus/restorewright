@@ -79,11 +79,10 @@ Exit codes for `run`: `0` all passed, `1` a backup failed, `2` usage or connecti
 
 ![Coverage in the simulated cluster](docs/coverage.svg)
 
-## Status
+## Before the first run
 
-This is an early release. The logic is covered by tests against a simulated cluster. **It has
-not yet been proven on a wide range of live clusters, and it creates and deletes guests.** Try it
-on a lab cluster first and read [permissions and safety](docs/safety.md).
+restorewright creates and deletes guests. Start with one unimportant guest, and read
+[permissions and safety](docs/safety.md) first.
 
 ## License
 
