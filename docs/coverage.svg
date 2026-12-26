@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="224" viewBox="0 0 688 224" role="img" aria-label="restorewright --simulate coverage">
+<rect width="688" height="224" rx="10" fill="#0d1117"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3" xml:space="preserve">
+<text x="24.0" y="56" textLength="8.4" font-weight="700" fill="#7ee787">$</text>
+<text x="40.9" y="56" textLength="278.2">restorewright --simulate coverage</text>
+<text x="24.0" y="96" textLength="42.1">STATE</text>
+<text x="91.4" y="96" textLength="33.7">VMID</text>
+<text x="150.4" y="96" textLength="33.7">NAME</text>
+<text x="327.5" y="96" textLength="109.6">NEWEST BACKUP</text>
+<text x="462.4" y="96" textLength="75.9">LAST TEST</text>
+<text x="588.8" y="96" textLength="75.9">LAST PASS</text>
+<text x="24.0" y="116" textLength="16.9" font-weight="700" fill="#7ee787">OK</text>
+<text x="91.4" y="116" textLength="25.3">100</text>
+<text x="150.4" y="116" textLength="42.1">web-1</text>
+<text x="327.5" y="116" textLength="101.2">0.3 days ago</text>
+<text x="462.4" y="116" textLength="42.1">never</text>
+<text x="588.8" y="116" textLength="42.1">never</text>
+<text x="24.0" y="136" textLength="16.9" font-weight="700" fill="#7ee787">OK</text>
+<text x="91.4" y="136" textLength="25.3">101</text>
+<text x="150.4" y="136" textLength="33.7">db-1</text>
+<text x="327.5" y="136" textLength="101.2">0.3 days ago</text>
+<text x="462.4" y="136" textLength="42.1">never</text>
+<text x="588.8" y="136" textLength="42.1">never</text>
+<text x="24.0" y="156" textLength="16.9" font-weight="700" fill="#7ee787">OK</text>
+<text x="91.4" y="156" textLength="25.3">102</text>
+<text x="150.4" y="156" textLength="42.1">dns-1</text>
+<text x="327.5" y="156" textLength="101.2">0.3 days ago</text>
+<text x="462.4" y="156" textLength="42.1">never</text>
+<text x="588.8" y="156" textLength="42.1">never</text>
+<text x="24.0" y="176" textLength="42.1" font-weight="700" fill="#ff7b72">STALE</text>
+<text x="91.4" y="176" textLength="25.3">103</text>
+<text x="150.4" y="176" textLength="84.3">legacy-erp</text>
+<text x="327.5" y="176" textLength="101.2">9.0 days ago</text>
+<text x="462.4" y="176" textLength="42.1">never</text>
+<text x="588.8" y="176" textLength="42.1">never</text>
+<text x="24.0" y="196" textLength="42.1" font-weight="700" fill="#ff7b72">STALE</text>
+<text x="91.4" y="196" textLength="25.3">104</text>
+<text x="150.4" y="196" textLength="59.0">new-app</text>
+<text x="327.5" y="196" textLength="33.7">none</text>
+<text x="462.4" y="196" textLength="42.1">never</text>
+<text x="588.8" y="196" textLength="42.1">never</text>
+</g></svg>

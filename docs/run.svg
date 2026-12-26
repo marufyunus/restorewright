@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="646" height="404" viewBox="0 0 646 404" role="img" aria-label="restorewright --simulate run">
+<rect width="646" height="404" rx="10" fill="#0d1117"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3" xml:space="preserve">
+<text x="24.0" y="56" textLength="8.4" font-weight="700" fill="#7ee787">$</text>
+<text x="40.9" y="56" textLength="236.0">restorewright --simulate run</text>
+<text x="40.9" y="96" textLength="387.8">restoring pbs:backup/vm/100/1799974080 as 9000</text>
+<text x="40.9" y="116" textLength="362.5">starting 9000 with its network disconnected</text>
+<text x="40.9" y="136" textLength="295.1">check systemctl is-active nginx: ok</text>
+<text x="24.0" y="156" textLength="50.6" font-weight="700" fill="#7ee787">PASSED</text>
+<text x="142.0" y="156" textLength="25.3">100</text>
+<text x="217.9" y="156" textLength="50.6">2m 35s</text>
+<text x="285.3" y="156" textLength="193.9">reached level &#x27;checked&#x27;</text>
+<text x="40.9" y="176" textLength="387.8">restoring pbs:backup/vm/101/1799974080 as 9000</text>
+<text x="40.9" y="196" textLength="362.5">starting 9000 with its network disconnected</text>
+<text x="40.9" y="216" textLength="168.6">check pg_isready: ok</text>
+<text x="40.9" y="236" textLength="337.2">check test -s /srv/db/PG_VERSION: failed</text>
+<text x="24.0" y="256" textLength="50.6" font-weight="700" fill="#ff7b72">FAILED</text>
+<text x="142.0" y="256" textLength="25.3">101</text>
+<text x="217.9" y="256" textLength="50.6">5m 47s</text>
+<text x="285.3" y="256" textLength="337.2">check failed: test -s /srv/db/PG_VERSION</text>
+<text x="40.9" y="276" textLength="387.8">restoring pbs:backup/ct/102/1799974080 as 9000</text>
+<text x="40.9" y="296" textLength="362.5">starting 9000 with its network disconnected</text>
+<text x="24.0" y="316" textLength="50.6" font-weight="700" fill="#7ee787">PASSED</text>
+<text x="142.0" y="316" textLength="25.3">102</text>
+<text x="243.2" y="316" textLength="25.3">48s</text>
+<text x="285.3" y="316" textLength="185.5">reached level &#x27;booted&#x27;</text>
+<text x="40.9" y="336" textLength="387.8">restoring pbs:backup/vm/103/1799222400 as 9000</text>
+<text x="40.9" y="356" textLength="362.5">starting 9000 with its network disconnected</text>
+<text x="24.0" y="376" textLength="50.6" font-weight="700" fill="#ff7b72">FAILED</text>
+<text x="142.0" y="376" textLength="25.3">103</text>
+<text x="217.9" y="376" textLength="50.6">2m 40s</text>
+<text x="285.3" y="376" textLength="261.3">started, then stopped by itself</text>
+</g></svg>
