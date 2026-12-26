@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "restorewright"
+description = "Prove that Proxmox VE backups restore: boot them in isolation, check them, keep the evidence."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Maruf Yunus" }]
+keywords = ["proxmox", "backup", "restore", "disaster-recovery", "verification"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = []
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+restorewright = "restorewright.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/marufyunus/restorewright"
+Issues = "https://github.com/marufyunus/restorewright/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "restorewright.__version__" }
+
+[tool.setuptools.package-data]
+restorewright = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
